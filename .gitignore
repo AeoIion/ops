@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Profile / 实验产物
+baseline/
+fused/
+ab/
+*.csv
+*.json
+*.prof
+*.npy
+*.pt
+
+# 模型源码副本（版权属上游，不入库）
+modeling_qwen3_5.py
+modeling_*.py
+_tmp/
+
+# 内部 skill / 工具模板
+agent-skills/
+
+# 私钥
+*.pem
+*.key
+
+# 日志
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
